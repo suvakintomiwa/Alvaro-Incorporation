@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RoutaHQ. Global Logistics & Supply Chain Solutions</title>
+  <title>Alvaro Incorporations - Global Logistics & Supply Chain Solutions</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav class="navbar clearfix">
+<nav class="navbar" role="navigation" aria-label="Main navigation">
   <div class="logo">ALVARO INC.</div>
-  <ul class="nav-links">
+  <button class="hamburger" aria-label="Toggle navigation" onclick="toggleNav()">☰</button>
+  <ul class="nav-links" id="nav-links">
     <li><a href="#home">Home</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#services">Services</a></li>
@@ -59,14 +60,16 @@
 <!-- About Section -->
 <section id="about">
   <h1>About Alvaro Incorporations</h1>
-  <p style="font-size: 1.2rem; text-align: center; max-width: 800px; margin: 0 auto 3rem;">Founded on the principle that global trade should be simple, transparent, and reliable, Alvaro Incorporations has emerged as a trusted partner for manufacturers, retailers, and e-commerce brands navigating the complexities of international commerce.</p>
-  
-  <p>We combine decades of industry expertise with cutting-edge technology to handle the heavy lifting of cross-border trade. Our integrated approach encompasses every aspect of the logistics journey — from initial consultation and route optimization to final delivery confirmation. We understand that in today's fast-paced business environment, supply chain disruptions can derail growth plans, which is why we've built our operations around predictability, transparency, and proactive communication.</p>
-  
-  <p>Our team of trade specialists, logistics coordinators, and technology experts work around the clock to ensure your cargo moves efficiently through global networks. We leverage strategic partnerships with carriers, warehouses, and local delivery services across 50+ countries to offer competitive rates and reliable service. Whether you're shipping a single container or managing complex multi-modal supply chains, we obsess over the details so your team can focus on what matters most — growing your business.</p>
-  
+  <p style="font-size: 1.2rem; text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+    Founded on the principle that global trade should be simple, transparent, and reliable, Alvaro Incorporations has emerged as a trusted partner for manufacturers, retailers, and e-commerce brands navigating the complexities of international commerce.
+  </p>
+  <p>
+    We combine decades of industry expertise with cutting-edge technology to handle the heavy lifting of cross-border trade. Our integrated approach encompasses every aspect of the logistics journey — from initial consultation and route optimization to final delivery confirmation. We understand that in today's fast-paced business environment, supply chain disruptions can derail growth plans, which is why we've built our operations around predictability, transparency, and proactive communication.
+  </p>
+  <p>
+    Our team of trade specialists, logistics coordinators, and technology experts work around the clock to ensure your cargo moves efficiently through global networks. We leverage strategic partnerships with carriers, warehouses, and local delivery services across 50+ countries to offer competitive rates and reliable service. Whether you're shipping a single container or managing complex multi-modal supply chains, we obsess over the details so your team can focus on what matters most — growing your business.
+  </p>
   <p><strong>Our Mission:</strong> To democratize global trade by making international logistics accessible, affordable, and anxiety-free for businesses of all sizes.</p>
-  
   <p><strong>Our Vision:</strong> To be the world's most trusted logistics partner, known for turning complex supply chain challenges into competitive advantages for our clients.</p>
 </section>
 
@@ -154,33 +157,33 @@
 <section id="why-choose">
   <h2>Why Choose Alvaro Incorporations</h2>
   <p style="text-align: center; font-size: 1.2rem; margin-bottom: 3rem;">We don't just move your cargo — we move your business forward with innovative solutions and unwavering commitment to excellence.</p>
-  
+
   <div class="features-grid">
     <div class="feature-item">
       <h3>Real-Time Visibility</h3>
       <p>Complete shipment tracking with live ETA updates, milestone notifications, and proactive exception management through our advanced tracking platform.</p>
     </div>
-    
+
     <div class="feature-item">
       <h3>Dedicated Account Management</h3>
       <p>Single point of contact with dedicated account managers plus 24/7 operations desk support for immediate assistance whenever you need it.</p>
     </div>
-    
+
     <div class="feature-item">
       <h3>Trade Compliance Expertise</h3>
       <p>In-house trade compliance specialists with deep knowledge of international regulations, ensuring smooth customs clearance and regulatory adherence.</p>
     </div>
-    
+
     <div class="feature-item">
       <h3>Competitive Carrier Rates</h3>
       <p>Leveraging strategic partnerships and volume commitments to secure competitive rates across air, sea, and ground transportation modes.</p>
     </div>
-    
+
     <div class="feature-item">
       <h3>Comprehensive Insurance</h3>
       <p>Full cargo protection options and comprehensive insurance coverage to safeguard your valuable shipments throughout the entire journey.</p>
     </div>
-    
+
     <div class="feature-item">
       <h3>Performance Analytics</h3>
       <p>Detailed KPI dashboard with monthly performance reviews and actionable insights to continuously optimize your supply chain operations.</p>
@@ -192,33 +195,33 @@
 <section>
   <h2>Industries We Serve</h2>
   <p style="text-align: center; margin-bottom: 3rem;">Our expertise spans across diverse industries, each with unique logistics requirements and regulatory considerations.</p>
-  
+
   <div class="features-grid">
     <div class="feature-item">
       <h3>Manufacturing & Industrial</h3>
       <p>Raw materials, machinery, and finished goods with specialized handling for oversized and high-value equipment.</p>
     </div>
-    
+
     <div class="feature-item">
       <h3>Retail & E-commerce</h3>
       <p>Consumer goods, apparel, electronics with fast-moving inventory management and seasonal demand planning.</p>
     </div>
-    
+
     <div class="feature-item">
       <h3>Automotive</h3>
       <p>Auto parts, accessories, and vehicles with just-in-time delivery and specialized automotive logistics expertise.</p>
     </div>
-    
+
     <div class="feature-item">
       <h3>Healthcare & Pharmaceuticals</h3>
       <p>Medical devices, pharmaceuticals, and healthcare supplies with temperature-controlled and compliant handling.</p>
     </div>
-    
+
     <div class="feature-item">
       <h3>Technology & Electronics</h3>
       <p>High-tech equipment, components, and consumer electronics with specialized packaging and security protocols.</p>
     </div>
-    
+
     <div class="feature-item">
       <h3>Food & Beverage</h3>
       <p>Perishables, packaged foods, and beverages with cold chain management and food safety compliance.</p>
@@ -294,6 +297,16 @@
   <p>For urgent shipment issues (24/7): emergency@alvaroinc.com</p>
 </footer>
 
+<script>
+function toggleNav() {
+  const links = document.getElementById('nav-links');
+  if (links.style.display === 'flex') {
+    links.style.display = 'none';
+  } else {
+    links.style.display = 'flex';
+  }
+}
+</script>
+
 </body>
 </html>
-
